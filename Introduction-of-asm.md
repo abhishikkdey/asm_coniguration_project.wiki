@@ -1,7 +1,24 @@
-#ASM (Automatic Storage Management)
+## ASM (Automatic Storage Management)
 
-~ps -ef|grep pmon
+It is a feature in oracle where ASM itself balence the data on the disk and give best performance
+before the introduction of asm data is tuned manually on the disk by dba
+ASM gives features of add/remove disk to move the data automatically.
+file management system is automatically managed by ASM. Before asm fileas are managed manually
+logical volume manager is manually manage by DBA . BUT ASM Automatically manage the volume no require of logical volume manager
+reducing the errors associated to manually manual maintenance task.
 
-<img width="647" height="70" alt="image" src="https://github.com/user-attachments/assets/d338bd57-87ad-4d99-8bf2-09e0fe681e81" />
+## Benifits of using ASM
+ASM stripe and mirror everything policy coupled with automatic rebalancing operation means that input/outpur performance tuning aimed at balencing disk utilization and eliminating disk hot spot is not required
+
+data file movements and reorganization placement of datafiles to satisfy performance requirement and spae constraints is not required.
+
+no longer need to define and enforce a file naming policy 
+logical volume , file system, cluster file system and raw device management not required.
+
+
+<img width="549" height="386" alt="image" src="https://github.com/user-attachments/assets/9eed8c1f-6516-4016-9f1d-a46723dffe28" />
+
+<img width="608" height="360" alt="image" src="https://github.com/user-attachments/assets/ea3cc2ff-742d-48db-9dd2-6791911b76eb" />
+
 
 
