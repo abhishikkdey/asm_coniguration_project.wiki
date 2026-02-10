@@ -44,22 +44,22 @@ smon and many others
 
 <img width="615" height="403" alt="image" src="https://github.com/user-attachments/assets/954e2a29-d607-4cf9-88e2-e7b96de05346" />
 
-#####  Why ASM is Used
+#  Why ASM is Used
 
 Before ASM, DBAs had to manage:
-#	Raw devices
-#	File systems
-#	Manual disk striping and mirroring
+##	Raw devices
+##	File systems
+##	Manual disk striping and mirroring
 ASM automates these tasks and improves performance and availability
 
-####  Key Features of ASM
+#  Key Features of ASM
 
-# Automatic disk striping
-# Automatic mirroring (data redundancy)
-# Online disk add/drop (rebalance)
-# High performance I/O
-# Simplified storage management
-# Integrated with Oracle RAC and Data Guard
+## Automatic disk striping
+## Automatic mirroring (data redundancy)
+## Online disk add/drop (rebalance)
+## High performance I/O
+## Simplified storage management
+## Integrated with Oracle RAC and Data Guard
 
 
 
