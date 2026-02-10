@@ -20,5 +20,19 @@ logical volume , file system, cluster file system and raw device management not 
 
 <img width="608" height="360" alt="image" src="https://github.com/user-attachments/assets/ea3cc2ff-742d-48db-9dd2-6791911b76eb" />
 
+## BACKBROUND PROCESS concerning to ASM
+asm instane comprising of mandatory background process as well as option background process
+among the background process some of these are listed below
+ARCn,
+ckpt,
+dbwn,
+diag,
+jnnn,
+pmon,
+psp0,
+reco
+smon and many others
+## these background process are not always do the same task as it would do in case of database instance for e.g lgwr proess is reposible for copying the change vector of from the log buffer of sga to rego log on disk. in the case of asm instance does not contain log buffer on its sga and also it does not use online rego log file on disk. the lgwr process in asm instance copying the log information to a asm disk.
+
 
 
