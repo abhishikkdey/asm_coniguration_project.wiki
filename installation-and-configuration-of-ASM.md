@@ -1,1 +1,1 @@
-#Automatic storage management configuration
+# here i made a comple new machine in my virtual box after that i install linux then oracle then [Configure Oracle ASM](https://www.support.dbagenesis.com/post/oracle-12c-installation-on-linux-with-asm#viewer-2tvp8)
