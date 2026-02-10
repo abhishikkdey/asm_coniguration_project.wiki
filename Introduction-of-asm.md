@@ -15,6 +15,11 @@ data file movements and reorganization placement of datafiles to satisfy perform
 no longer need to define and enforce a file naming policy 
 logical volume , file system, cluster file system and raw device management not required.
 
+## ASM instance primary process
+
+<img width="615" height="403" alt="image" src="https://github.com/user-attachments/assets/789ff12d-be6f-46f4-86da-988e7e9493d1" />
+
+
 
 <img width="549" height="386" alt="image" src="https://github.com/user-attachments/assets/9eed8c1f-6516-4016-9f1d-a46723dffe28" />
 
@@ -33,6 +38,11 @@ psp0,
 reco
 smon and many others
 ## these background process are not always do the same task as it would do in case of database instance for e.g lgwr proess is reposible for copying the change vector of from the log buffer of sga to rego log on disk. in the case of asm instance does not contain log buffer on its sga and also it does not use online rego log file on disk. the lgwr process in asm instance copying the log information to a asm disk.
+
+## ASM instance primary process
+
+<img width="615" height="403" alt="image" src="https://github.com/user-attachments/assets/954e2a29-d607-4cf9-88e2-e7b96de05346" />
+
 
 
 
