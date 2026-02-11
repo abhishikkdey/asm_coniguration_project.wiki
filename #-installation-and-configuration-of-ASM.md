@@ -5,3 +5,38 @@
 <img width="966" height="602" alt="image" src="https://github.com/user-attachments/assets/79b46ad1-7dc1-449b-96d0-ce389b08208d" />
 
 note - asm configuration will be done on machine asm
+
+# [Prerequisites]
+yum install -y oracle-database-preinstall-19c
+yum -y install oracleasm*
+yum -y install kmod-oracleasm*
+# Add below OS groups
+groupadd -g 54327 asmdba
+groupadd -g 54328 asmoper
+groupadd -g 54329 asmadmin
+# Addasmdba as secondary group to Oracle user
+usermod -a -G asmdba oracle
+# Create Grid User
+useradd -u 54331 -g oinstall -G dba,asmdba,asmoper,asmadmin,racdba grid
+Change the password for Oracle and Grid user
+
+passwd oracle
+passwd grid
+# Create the Directories for Oracle Database installation
+mkdir -p /u01/app/oracle
+
+mkdir -p /u01/app/oracle/product/19.0.0/dbhome_1
+
+chwon -R oracle:oinstall /u01
+# Create the Directories for Oracle Grid installation
+mkdir –p  /u01/app/grid
+
+mkdir –p  /u01/app/grid/product/19.0.0/grid_home
+
+chown -R grid:oinstall  /u01/app/grid
+
+chmod -R 775 /u01
+# Step2. Configure Oracle ASM
+'oracleasm configure -i'
+
+<img width="648" height="344" alt="image" src="https://github.com/user-attachments/assets/ea66ef51-a099-4137-b920-01121527ef4d" />
