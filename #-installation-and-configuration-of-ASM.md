@@ -40,3 +40,8 @@ chmod -R 775 /u01
 'oracleasm configure -i'
 
 <img width="648" height="344" alt="image" src="https://github.com/user-attachments/assets/ea66ef51-a099-4137-b920-01121527ef4d" />
+
+'oracleasm init'
+
+<img width="528" height="141" alt="image" src="https://github.com/user-attachments/assets/2e190e22-c7e3-4eae-8622-34bc195e2894" />
+
