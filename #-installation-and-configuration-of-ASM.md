@@ -48,9 +48,16 @@ chmod -R 775 /u01
 # disk added 30 gb
 <img width="626" height="214" alt="image" src="https://github.com/user-attachments/assets/e0666ae1-96d5-4674-862a-8d19325ddef0" />
 
-# 'fdisk -l' to list the disk
+# 'fdisk -l' to list the disk and for partition 'fdisk /dev/sdb'
 <img width="620" height="310" alt="image" src="https://github.com/user-attachments/assets/74e5019c-53e2-4694-a8de-13821ac5055e" />
 
 <img width="602" height="82" alt="image" src="https://github.com/user-attachments/assets/f07303bd-5e04-4be5-a171-acc856e3fc68" />
 
+# creating disk for data and fra
+
+<img width="512" height="128" alt="image" src="https://github.com/user-attachments/assets/dfe6e0dc-baf3-4576-ac78-5e23a9ab6b79" />
+
+# To check the disk 'ls -lrt /dev/oracleasm/disks'
+
+<img width="445" height="93" alt="image" src="https://github.com/user-attachments/assets/f0dc3033-1367-44d4-bcf2-43a06b5f6281" />
 
