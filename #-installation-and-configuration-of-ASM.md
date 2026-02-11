@@ -45,3 +45,6 @@ chmod -R 775 /u01
 
 <img width="528" height="141" alt="image" src="https://github.com/user-attachments/assets/2e190e22-c7e3-4eae-8622-34bc195e2894" />
 
+# disk added 30 gb
+<img width="626" height="214" alt="image" src="https://github.com/user-attachments/assets/e0666ae1-96d5-4674-862a-8d19325ddef0" />
+
