@@ -48,3 +48,9 @@ chmod -R 775 /u01
 # disk added 30 gb
 <img width="626" height="214" alt="image" src="https://github.com/user-attachments/assets/e0666ae1-96d5-4674-862a-8d19325ddef0" />
 
+# 'fdisk -l' to list the disk
+<img width="620" height="310" alt="image" src="https://github.com/user-attachments/assets/74e5019c-53e2-4694-a8de-13821ac5055e" />
+
+<img width="602" height="82" alt="image" src="https://github.com/user-attachments/assets/f07303bd-5e04-4be5-a171-acc856e3fc68" />
+
+
