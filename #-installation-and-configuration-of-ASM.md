@@ -66,3 +66,11 @@ chmod -R 775 /u01
 
 'unzip linuxx64_12201_grid_home.zip-d /u01/app/grid/product/19.3.0/grid_home'
 
+'cd /u01/app/grid/product/19.0.0/grid_home'
+
+<img width="831" height="551" alt="image" src="https://github.com/user-attachments/assets/7c6f4e58-8def-4230-914e-c71f40f609dd" />
+
+
+<img width="728" height="173" alt="image" src="https://github.com/user-attachments/assets/40cd202c-f5d1-4fe2-b17d-ecd88f449908" />
+
+
