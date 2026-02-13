@@ -85,4 +85,6 @@ chmod -R 775 /u01
 
 # './asmca'
 
+<img width="1033" height="449" alt="image" src="https://github.com/user-attachments/assets/c4155b02-f2f0-4cbd-8644-8b440d21fd36" />
+
 
