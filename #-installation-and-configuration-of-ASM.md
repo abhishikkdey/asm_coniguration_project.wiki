@@ -79,6 +79,7 @@ chmod -R 775 /u01
 
 <img width="834" height="539" alt="image" src="https://github.com/user-attachments/assets/24f6f055-f534-400c-acfc-c9ee766d01ce" />
 
+#from grid
 
 # 'cd /u01/app/grid/product/19.0.0/grid_home/bin'
 
