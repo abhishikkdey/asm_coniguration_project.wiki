@@ -93,6 +93,6 @@ chmod -R 775 /u01
 
 <img width="989" height="612" alt="image" src="https://github.com/user-attachments/assets/48c9ca05-9522-4f7f-881c-9a3fe25ef7b5" />
 
-#'init 6' to restart and login from oracle
+##'init 6' to restart and login from oracle
 
 
