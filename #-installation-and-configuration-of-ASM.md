@@ -95,4 +95,11 @@ chmod -R 775 /u01
 
 ##'init 6' to restart and login from oracle
 
+# create container database with advance configuration from oracle user path '/u01/app/oracle/product/19.0.0/dbhome_1/bin' using ./dbca
+
+<img width="868" height="608" alt="image" src="https://github.com/user-attachments/assets/26201525-3f08-4d25-beec-92f0b6ff32e0" />
+
+
+
+
 
