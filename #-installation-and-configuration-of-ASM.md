@@ -87,4 +87,12 @@ chmod -R 775 /u01
 
 <img width="1033" height="449" alt="image" src="https://github.com/user-attachments/assets/c4155b02-f2f0-4cbd-8644-8b440d21fd36" />
 
+<img width="959" height="607" alt="image" src="https://github.com/user-attachments/assets/06fe2a5e-a694-4d23-9714-7f7c40be0b82" />
+
+<img width="968" height="606" alt="image" src="https://github.com/user-attachments/assets/2ab9a5e6-dbe0-4607-8f63-f5d1d7cfcee0" />
+
+<img width="989" height="612" alt="image" src="https://github.com/user-attachments/assets/48c9ca05-9522-4f7f-881c-9a3fe25ef7b5" />
+
+#'init 6' to restart and login from oracle
+
 
