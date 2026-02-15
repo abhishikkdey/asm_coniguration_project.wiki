@@ -106,6 +106,7 @@ chmod -R 775 /u01
 
 <img width="852" height="208" alt="image" src="https://github.com/user-attachments/assets/fb136452-1f72-4f25-b096-3460d586fb65" />
 
+<img width="820" height="606" alt="image" src="https://github.com/user-attachments/assets/dc8632df-b93b-4a9e-adef-2ae6d40ab58e" />
 
 
 
