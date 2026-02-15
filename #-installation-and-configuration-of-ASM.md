@@ -99,6 +99,12 @@ chmod -R 775 /u01
 
 <img width="868" height="608" alt="image" src="https://github.com/user-attachments/assets/26201525-3f08-4d25-beec-92f0b6ff32e0" />
 
+# DBCA Does Not Display ASM Disk Groups in 19c
+<img width="681" height="277" alt="image" src="https://github.com/user-attachments/assets/081a655a-af5a-44f2-b264-fb5e6b153763" />
+
+<img width="723" height="187" alt="image" src="https://github.com/user-attachments/assets/b75ff53f-646d-44b9-be8c-16bfb1f9af68" />
+
+
 
 
 
