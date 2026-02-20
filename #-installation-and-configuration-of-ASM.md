@@ -100,13 +100,23 @@ chmod -R 775 /u01
 <img width="868" height="608" alt="image" src="https://github.com/user-attachments/assets/26201525-3f08-4d25-beec-92f0b6ff32e0" />
 
 # DBCA Does Not Display ASM Disk Groups in 19c
+
+##following permission is to be given before ./dbca to list both the disk
+
+##'chmod 6751 /u01/app/oracle/product/19.0.0/dbhome_1/'
+
 <img width="681" height="277" alt="image" src="https://github.com/user-attachments/assets/081a655a-af5a-44f2-b264-fb5e6b153763" />
+
 
 <img width="723" height="187" alt="image" src="https://github.com/user-attachments/assets/b75ff53f-646d-44b9-be8c-16bfb1f9af68" />
 
+
 <img width="852" height="208" alt="image" src="https://github.com/user-attachments/assets/fb136452-1f72-4f25-b096-3460d586fb65" />
 
+
+
 <img width="820" height="606" alt="image" src="https://github.com/user-attachments/assets/dc8632df-b93b-4a9e-adef-2ae6d40ab58e" />
+
 
 
 
